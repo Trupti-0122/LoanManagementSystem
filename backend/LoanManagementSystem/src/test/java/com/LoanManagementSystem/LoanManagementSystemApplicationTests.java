@@ -1,4 +1,4 @@
-package com.loan_management_system;
+package com.LoanManagementSystem;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
